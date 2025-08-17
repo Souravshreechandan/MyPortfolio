@@ -8,7 +8,7 @@ const projects=[
         name:"Shoping app",
         technologies:"MERN STACK",
         image:shopingImage,
-        github:"https://github.com/Souravshreechandan/E-commerce",
+        github:"https://github.com/Souravshreechandan/onlineShoping_app",
     },
     {
         id:2,
